@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Sobre Nós</title>
+    <link href="images/icocerva.ico" rel="icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        p {
+            color: #fff;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url('image/fundo.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .blurry-background {
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(2px);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            background-color: rgba(51, 51, 51, 0.7);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        nav ul {
+            list-style-type: none;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: rgba(51, 51, 51, 0.7);
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .footer {
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        section {
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            margin: 20px 0;
+            padding: 20px;
+        }
+
+        #sobreNos {
+            padding: 20px;
+        }
+
+        #equipe {
+            padding: 20px;
+        }
+
+        .team-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .team-member {
+            display: flex;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+            align-items: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            max-width: 500px;
+            margin-bottom: 20px;
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            margin-right: 20px;
+        }
+
+        .team-member div {
+            max-width: 300px;
+        }
+
+        .team-member:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+    </style>
+    <script src="scripts.js" defer></script>
+</head>
+
+<body background="image/fundo.jpg"></body>
+    <header class="blurry-background">
+        <h1>Sobre Nós</h1>
+    </header>
+    <main class="blurry-background">
+        <section id="sobreNos">
+
+            <br><br>
+
+            <h2>Nada melhor do que uma cerveja gelada depois de um longo dia, certo? E é por isso que estamos aqui! Nosso
+                foco é te levar para os melhores lugares. Conheça um pouco da nossa equipe</h2>
+
+            <br><br>
+
+            <h3>Desenvolvedores:</h3>
+
+            <br><br>
+
+            <div class="team-list">
+                <div class="team-member">
+                    <img src="image/equipe/enzo.png" alt="Enzo">
+                    <div>
+                        <h4>Enzo</h4>
+                        <h5>Front-end</h5>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="image/equipe/denilson.png" alt="Denilson">
+                    <div>
+                        <h4>Denilson</h4>
+                        <h5>Back-end</h5>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="image/equipe/adelino.png" alt="Adelino">
+                    <div>
+                        <h4>Adelino</h4>
+                        <h5>Ortografia</h5>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="image/equipe/bruno.jpeg" alt="Bruno">
+                    <div>
+                        <h4>Bruno</h4>
+                        <h5>BD</h5>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="image/equipe/rafael.png" alt="Rafael">
+                    <div>
+                        <h4>Rafael</h4>
+                        <h5>Designer</h5>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="image/equipe/franco.png" alt="Franco">
+                    <div>
+                        <h4>Franco</h4>
+                        <h5>Analista</h5>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <h2>Nossas informações!</h2>
+        </div>
+
+        <br><br>
+
+        <div id="politicaTermos">
+            <h3>Política e Termos:</h3>
+
+            <br><br>
+
+            <ul>
+                <!-- Política de Privacidade -->
+                <li>Política de Privacidade</li>
+
+                <br>
+
+                <!-- Termos de Uso -->
+                <li>Termos de Uso</li>
+            </ul>
+
+        </div>
+        
+        <br><br>
+
+        <div id="copyright">
+            &copy; <strong>Copyright</strong><span> FUMEC 2024</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
