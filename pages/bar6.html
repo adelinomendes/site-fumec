@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>PORKS</title>
+    <link href="../image/bares/favicon.ico" rel="icon">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        p {
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url('../image/bares/porks.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .blurry-background {
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            background-color: rgba(51, 51, 51, 0.7);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        nav ul {
+            list-style-type: none;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: rgba(51, 51, 51, 0.7);
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .footer {
+            text-align: center;
+            padding-left: 20px;
+        }
+
+        section {
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            margin: 20px 0;
+            padding: 20px;
+        }
+
+        .bar-details {
+            text-align: center;
+        }
+
+        .bar-details img {
+            width: 80%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .bar-details p {
+            color: #fff;
+            font-size: 1.2em;
+            line-height: 1.5;
+        }
+
+        .back-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1em;
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .map-section {
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            margin: 20px 0;
+            padding: 20px;
+        }
+
+        .map-section iframe {
+            width: 80%;
+            height: 400px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="blurry-background">
+        <h1>PORKS</h1>
+    </header>
+
+    <main class="blurry-background">
+        <section class="bar-details">
+            <p>Bem-vindo ao Porks, o lugar onde os amantes de carne de porco suculenta e Chopp artesanal se encontram
+                para uma experiência memorável! Este bar acolhedor, situado no coração da cidade, é um refúgio para os
+                apreciadores de boa comida, bebida e música. O cardápio apresenta uma variedade de sanduíches
+                irresistíveis. No Porks, a combinação de carne de porco suculenta, cerveja gelada e boa música é uma
+                garantia de uma experiência gastronômica inesquecível.
+            </p>
+
+            <img src="../image/bares/porks.jpg" alt="Porks">
+
+            <br><br>
+
+            <div class="button-container">
+                <a class="back-link" href="https://www.instagram.com/porks_pcatiradentes/" target="_blank"
+                    class="instagram">Instagram</a>
+            </div>
+
+            <br><br>
+
+            <p>Horário de funcionamento: Segunda a Domingo, das 17:00 às 01:00.</p>
+            <p>Endereço: Av. Brasil, 1348 - Santa Efigênia, Belo Horizonte - MG, 30130-009.</p>
+        </section>
+
+        <!-- Adiciona a seção do mapa -->
+        <section class="map-section">
+            <h2>Localização</h2>
+
+            <br><br>
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15003.514305770139!2d-43.9316617!3d-19.929521!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6998c54a49baf%3A0x818d291946075190!2sPORKS%20-%20Pra%C3%A7a%20Tiradentes!5e0!3m2!1spt-BR!2sbr!4v1717023689425!5m2!1spt-BR!2sbr"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+    </main>
+
+    <footer class="blurry-background">
+        <div class="footer">
+            <div class="button-container">
+                <a class="back-link" href="../index.html">Voltar</a>
+            </div>
+
+            <br><br>
+
+            <h2>Nossas informações!</h2>
+        </div>
+
+        <br><br>
+
+        <div id="politicaTermos">
+            <h3>Política e Termos</h3>
+
+            <br>
+
+            <ul>
+                Política de Privacidade
+
+                <br><br>
+
+                Termos de Uso
+            </ul>
+        </div>
+
+        <br><br>
+
+        <div id="copyright">
+            &copy; <strong>Copyright</strong><span> FUMEC 2024</span>
+        </div>
+    </footer>
+</body>
+
+</html>
